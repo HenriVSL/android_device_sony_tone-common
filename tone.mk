@@ -438,6 +438,16 @@ $(foreach target, $(shell cat $(LOCAL_PATH)/vndk.txt), $(eval PRODUCT_PACKAGES +
 
 # LOS22.2: legacy vndk_package module removed.
 
+# Android 15 (ro.vndk.version 202404) gives vendor code only /vendor plus LLNDK,
+# so the former VNDK libraries the Oreo blobs link against must be installed in /vendor.
+# Missing ones found by scanning DT_NEEDED of every vendor ELF (vndk.txt lacks them).
+PRODUCT_PACKAGES += \
+    libion.vendor \
+    libnetutils.vendor \
+    libpower.vendor \
+    libprotobuf-cpp-lite-v29 \
+    libsqlite.vendor
+
 # LOS22.2: libprotobuf-cpp-lite-v29 is installed
 # by hardware/lineage/compat for ARM32 and ARM64.
 
