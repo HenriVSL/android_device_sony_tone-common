@@ -790,7 +790,7 @@ vendor/etc/init/netmgrd.rc|5c592bd2cf775462e147d3def97e99abbac4631e
 vendor/etc/init/port-bridge.rc|e52d61a0de5e8a3b21bfbfca929e862422645377
 vendor/etc/init/vendor.qti.rmt_storage.rc|bc212c6353c2ded44ae4d759605fbbe55aa4fa3f
 vendor/etc/init/vendor.qti.tftp.rc|b27f188cbffba470a4510d50e46ff7c8446c22cb
-vendor/etc/seccomp_policy/atfwd@2.0.policy|74fdb7d47bdb6d0cb06b13701a96a76c9171ab5d
+vendor/etc/seccomp_policy/atfwd@2.0.policy|da0ecc6378a5df652f412c4aac8423e50f27a53e
 vendor/lib64/libconfigdb.so|328b14c4b2a855a5db0de161b8637708d5c08c14
 vendor/lib64/liblqe.so|b55e5c0f0973dcf3680e6d0d0de6ba9171de3eb6
 vendor/lib64/libmdmdetect.so|4dee2a700aad658f3f30a6da069c867307ed371c
@@ -852,7 +852,7 @@ vendor/radio/qcril_database/upgrade/10_version_update_ecc_table.sql|1ca05b047116
 
 # QC RIL - from LA.UM.9.6.3.r1-06200-89xx.0
 vendor/bin/hw/qcrild|77d0168fbad7db01eec8abd9df25f19c05411eb4
-vendor/etc/init/qcrild.rc|17cf4934bf443cf6469d8b3ff622eeb0e4a0aac6
+vendor/etc/init/qcrild.rc|893f7258dea431cb0965da1044045fcf50cdaf40
 vendor/lib64/libqcrilFramework.so|dc62bd4f3685c420d43f4f5f4141d5908212df86
 vendor/lib64/libril-qc-hal-qmi.so|f7a5b1ecd19c142fcfafcd46add97c9610e011c4
 vendor/lib64/qcrild_librilutils.so|f12ebc05420621d930ffe7f4b4859117e3c9fc35
@@ -1007,7 +1007,7 @@ vendor/lib/libQSEEComAPI.so|3becb53edd33a6bd8e84b8695cec09b133c1717d
 lib/vendor.qti.hardware.tui_comm@1.0.so|9731f132da85eb8dbecaaeb8de8aae688451de88
 lib64/vendor.qti.hardware.tui_comm@1.0.so|cb02db4598465bcb72363784245df14ac9c2adea
 vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti|3328d433e889426d16fbae33a3304d783c70c0d5
-vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc|2cfc563d7e1579374f001c94588fae7835a12ffc
+# dora: not installed, Trusted UI unused and crashes on A15: vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc|2cfc563d7e1579374f001c94588fae7835a12ffc
 vendor/lib/vendor.qti.hardware.tui_comm@1.0_vendor.so|cf86dc8570d565961c0009139f661fe7b9b01e34
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0_vendor.so|706bc2080f47aa13537e565cd11fc18c1e7e7d64
 
