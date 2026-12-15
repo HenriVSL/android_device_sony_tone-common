@@ -22,3 +22,5 @@ type sysfs_fingerprint, sysfs_type, fs_type;
 
 # persist
 type persist_wlan_file, file_type;
+
+type sysfs_tap_to_wake, sysfs_type, fs_type;

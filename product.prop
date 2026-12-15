@@ -1,2 +1,10 @@
 # IMS
 ro.telephony.block_binder_thread_on_incoming_calls=false
+
+# Moved from vendor.prop: read by system-side code; vendor_init may not set these labels on Android 15
+ro.qcom.adreno.qgl.ShaderStorageImageExtendedFormats=0
+bluetooth.hfp.client=1
+ro.charger.enable_suspend=true
+persist.nfc.smartcard.config=SIM1,SIM2,eSE1
+persist.bluetooth.avrcpversion=avrcp16
+persist.demo.hdmirotationlock=false

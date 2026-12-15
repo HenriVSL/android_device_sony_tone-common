@@ -13,4 +13,6 @@ allow init {
 # Allow init to create tad socket
 allow init tad_socket:sock_file create_file_perms;
 
-
+# init.qcom.rc: eMMC queue tuning and LED ownership
+allow init sysfs_devices_block:file w_file_perms;
+allow init sysfs_leds:file setattr;

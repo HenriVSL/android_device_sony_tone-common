@@ -2,3 +2,9 @@
 allow hvdcp sysfs:{ file dir } { read open };
 
 dontaudit hvdcp self:capability { dac_override };
+
+# Quick-charge negotiation: power_supply/battery/dp_dm
+allow hvdcp sysfs_battery_supply:dir search;
+allow hvdcp sysfs_battery_supply:file rw_file_perms;
+
+get_prop(hvdcp, vendor_hvdcp_opti_prop)

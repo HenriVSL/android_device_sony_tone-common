@@ -2,3 +2,15 @@ vendor_internal_prop(audio_gain_prop)
 vendor_internal_prop(semc_version_prop)
 vendor_internal_prop(tareset_notfirstboot_prop)
 vendor_internal_prop(vendor_net_radio_prop)
+
+# Oreo blob tuning/debug properties (found with a short setenforce 1 window)
+vendor_internal_prop(vendor_camera_legacy_prop)
+vendor_internal_prop(vendor_fastrpc_prop)
+vendor_internal_prop(vendor_cnss_prop)
+vendor_internal_prop(vendor_audio_cal_prop)
+vendor_internal_prop(vendor_bt_rfkill_prop)
+
+# Set by vendor, read by the IWLAN DataService (radio, a system domain)
+vendor_restricted_prop(vendor_iwlan_prop)
+
+vendor_internal_prop(vendor_nfc_port_prop)

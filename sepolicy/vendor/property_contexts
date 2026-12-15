@@ -9,3 +9,21 @@ semc.version.                    u:object_r:semc_version_prop:s0
 sys.listeners.registered         u:object_r:vendor_tee_listener_prop:s0
 oem.device.imeicache             u:object_r:radio_prop:s0
 sys.fake_bs_flag0                u:object_r:vendor_radio_prop:s0
+ro.vendor.semc.version.   u:object_r:semc_version_prop:s0
+
+# Oreo blob tuning/debug properties
+cameradaemon.                       u:object_r:vendor_camera_legacy_prop:s0
+persist.cam.                        u:object_r:vendor_camera_legacy_prop:s0
+persist.partial.skip                u:object_r:vendor_camera_legacy_prop:s0 exact
+persist.enable.max.pending.buf      u:object_r:vendor_camera_legacy_prop:s0 exact
+fastrpc.perf.                       u:object_r:vendor_fastrpc_prop:s0
+persist.hvdcp.                      u:object_r:vendor_hvdcp_opti_prop:s0
+persist.cnss-daemon.                u:object_r:vendor_cnss_prop:s0
+persist.vendor.wigig.npt.enable     u:object_r:vendor_cnss_prop:s0 exact
+persist.audio.calfile               u:object_r:vendor_audio_cal_prop:s0
+ro.rfkilldisabled                   u:object_r:vendor_bt_rfkill_prop:s0 exact
+
+persist.vendor.data.iwlan.enable    u:object_r:vendor_iwlan_prop:s0 exact
+
+persist.vendor.iwlan.                u:object_r:vendor_iwlan_prop:s0
+ro.nfc.port                          u:object_r:vendor_nfc_port_prop:s0 exact

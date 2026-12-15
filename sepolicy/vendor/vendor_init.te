@@ -33,3 +33,6 @@ allow vendor_init {
   proc_dirty
   proc
 }:file w_file_perms;
+
+set_prop(vendor_init, vendor_iwlan_prop)
+set_prop(vendor_init, vendor_nfc_port_prop)

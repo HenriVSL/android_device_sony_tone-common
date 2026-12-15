@@ -18,3 +18,7 @@ allow thermanager {
     sysfs_thermal
     sysfs_usb_supply
 }:{ file lnk_file } rw_file_perms;
+
+# Sony thermanager caps CPU frequency via msm_performance
+allow thermanager sysfs_msm_perf:dir search;
+allow thermanager sysfs_msm_perf:file rw_file_perms;
