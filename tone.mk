@@ -398,6 +398,7 @@ PRODUCT_COPY_FILES += \
 # Shim
 PRODUCT_PACKAGES += \
     libshim_binder \
+    libthermalclient \
     libcutils_shim \
     libims-shim
 

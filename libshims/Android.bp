@@ -20,3 +20,10 @@ cc_library_shared {
     compile_multilib: "64",
     system_ext_specific: true
 }
+
+// Stub for libqti-perfd's libthermalclient dependency (no thermal-engine on tone)
+cc_library_shared {
+    name: "libthermalclient",
+    proprietary: true,
+    srcs: ["thermalclient.c"],
+}
