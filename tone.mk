@@ -45,6 +45,10 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_SOONG_NAMESPACES += device/sony/tone-common
 PRODUCT_SOONG_NAMESPACES += hardware/broadcom/libbt
 
+# Recovery
+PRODUCT_COPY_FILES += \
+    device/sony/tone-common/recovery/init.recovery.qcom.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.qcom.rc
+
 # Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \

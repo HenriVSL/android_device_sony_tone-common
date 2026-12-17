@@ -1,0 +1,12 @@
+# Recovery-only init for tone (LineageOS recovery).
+
+on init
+    # The main ROM creates this link in init.qcom.rc; recovery needs it too,
+    # since its fstab and the BCB (misc) use /dev/block/bootdevice/by-name.
+    wait /dev/block/platform/soc/${ro.boot.bootdevice}
+    symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+
+    # The tone kernel only has the configfs USB gadget (no android_usb),
+    # so switch the stock recovery init.rc to its configfs path.
+    # sys.usb.controller comes from vendor.prop (6a00000.dwc3).
+    setprop sys.usb.configfs 1
