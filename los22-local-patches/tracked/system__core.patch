@@ -1,0 +1,17 @@
+diff --git a/libutils/binder/RefBase.cpp b/libutils/binder/RefBase.cpp
+index 4291f1e..1345b02 100644
+--- a/libutils/binder/RefBase.cpp
++++ b/libutils/binder/RefBase.cpp
+@@ -170,6 +170,12 @@ void sp_report_stack_pointer() { LOG_ALWAYS_FATAL("RefBase used with stack point
+ // is used in environments where there may not be a guard page below (at higher addresses than)
+ // the bottom of the stack.
+ static void check_not_on_stack(const void* ptr) {
++#if defined(__ANDROID_VENDOR__)
++    // dora: prebuilt Oreo vendor blobs (e.g. Qualcomm pm-service) hold RefBase objects
++    // on the stack. Only the vendor variant of libutils skips the check.
++    (void)ptr;
++    return;
++#endif
+     static constexpr int MIN_PAGE_SIZE = 0x1000;  // 4K. Safer than including sys/user.h.
+     static constexpr uintptr_t MIN_PAGE_MASK = ~static_cast<uintptr_t>(MIN_PAGE_SIZE - 1);
+     uintptr_t my_frame_address =
